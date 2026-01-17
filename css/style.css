@@ -1,0 +1,13 @@
+* {
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: antiquewhite
+}
+
+body{
+    background-color: #69becf;
+    color: #28236b;
+    font-size: 21px;
+    font-family: Calibri,Candara,Segoe,"Segoe UI",Optima,Arial,sans-serif; 
+    text-align: left;
+}
