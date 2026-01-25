@@ -1,0 +1,93 @@
+* {
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: antiquewhite
+}
+
+body{
+    background-color: #69becf;
+    color: #28236b;
+    font-size: 21px;
+    font-family: Calibri,Candara,Segoe,"Segoe UI",Optima,Arial,sans-serif; 
+    
+
+    display: flex;
+    box-sizing: border-box;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.header {
+    height: 250px;
+}
+
+.footer {
+    margin-top: auto;
+}
+
+.gameContainer {
+    flex-grow: 1;
+}
+
+#divGameBoard {
+    display: flex;
+    flex-wrap: wrap;
+    flex: 1 1;
+    margin-left: 100px;
+    margin-right: 100px;
+    width: 600px;
+}
+
+.gameTextContent {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.square {
+    display: flex;
+    background-color: burlywood;
+    flex-basis: 32%;
+    flex-grow: 1;
+    box-sizing: border-box;
+    transition: all;
+    transition-duration: 0.5s;
+    margin: 2px;
+    height: 100px;
+    width: 100px;
+    align-items: center;
+    justify-content: center;
+}
+
+.square:hover {
+    background-color: darkorange !important;
+    transition: all;
+    transition-duration: 0.1s;
+}
+
+.winningSquare {
+    font-weight: bold;
+    font-size: larger;
+    color: darkgreen;
+}
+
+.button {
+    background-color: rgb(56, 0, 111);
+    color: rgb(164, 67, 255);
+    margin: 5px;
+    border-radius: 5px;
+}
+
+.inputText {
+    color:#28236b;
+}
+
+.playerInfoTextArea{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+}
